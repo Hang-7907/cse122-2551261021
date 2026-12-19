@@ -1,0 +1,63 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 30px 20px;
+    background-color: #0f172a;
+    color: #e2e8f0;
+    font-family: Arial, sans-serif;
+}
+
+
+.thu-vien {
+    width: 100%;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+/* Tiêu đề */
+h1 {
+    text-align: center;
+    margin-bottom: 10px;
+    font-size: 30px;
+}
+
+/* Mô tả */
+.mo-ta {
+    text-align: center;
+    color: #94a3b8;
+    margin-bottom: 30px;
+}
+
+/* Lưới ảnh 3 cột */
+.luoianh {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+}
+
+/* Khung từng ảnh */
+figure {
+    margin: 0;
+    background-color: #1e293b;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+/* Ảnh danh thắng */
+figure img {
+    width: 100%;
+    height: 170px;
+    object-fit: cover;
+    display: block;
+}
+
+/* Chú thích ảnh */
+figcaption {
+    padding: 14px;
+    text-align: center;
+    color: #e2e8f0;
+    font-size: 15px;
+}

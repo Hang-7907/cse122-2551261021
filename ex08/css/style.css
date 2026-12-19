@@ -1,0 +1,154 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background-color: #ffffff;
+    color: #333333;
+    line-height: 1.5;
+    padding: 15px 25px;
+}
+
+.site-header {
+    max-width: 1000px;
+    margin: 0 auto 15px auto;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #dddddd;
+}
+
+.site-header h1 {
+    font-size: 24px;
+    color: #555555;
+    font-weight: bold;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: 210px 1fr;
+    gap: 20px;
+    max-width: 1000px;
+    margin: 0 auto;
+    align-items: start;
+}
+
+/* Menu dọc bên trái (<nav>) */
+nav {
+    border: 1px solid #d9e2ec;
+    background-color: #f8fafc;
+    position: sticky;
+    top: 15px;
+}
+
+.nav-title {
+    background-color: #eef4fa;
+    color: #1668C1;
+    font-weight: bold;
+    font-size: 14px;
+    padding: 8px 12px;
+    border-bottom: 1px solid #d9e2ec;
+}
+
+nav ul {
+    list-style: none;
+}
+
+nav ul li {
+    border-bottom: 1px solid #e6ecf2;
+}
+
+nav ul li:last-child {
+    border-bottom: none;
+}
+
+nav ul li a {
+    display: block;
+    padding: 8px 12px;
+    text-decoration: none;
+    color: #1668C1;
+    font-size: 13px;
+}
+
+nav ul li a:hover {
+    background-color: #1668C1;
+    color: #ffffff;
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.category {
+    border: 1px solid #e0e0e0;
+    background-color: #ffffff;
+}
+
+.category-header {
+    background-color: #1668C1;
+    color: #ffffff;
+    font-size: 15px;
+    font-weight: bold;
+    padding: 7px 12px;
+}
+
+.article-list {
+    padding: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.article-item {
+    display: grid;
+    grid-template-columns: 1fr 140px;
+    gap: 15px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid #eeeeee;
+    align-items: start;
+}
+
+.article-item:last-child {
+    border-bottom: none;
+    padding-bottom: 0;
+}
+
+.article-content h3 {
+    font-size: 14px;
+    color: #1668C1;
+    margin-bottom: 5px;
+}
+
+.article-content p {
+    font-size: 13px;
+    color: #444444;
+}
+
+.article-item img {
+    width: 140px;
+    height: 95px;
+    object-fit: cover;
+    border: 1px solid #cccccc;
+    padding: 2px;
+    background-color: #ffffff;
+}
+
+.back-to-top {
+    text-align: right;
+    padding: 6px 12px;
+    border-top: 1px solid #f0f0f0;
+    background-color: #fafafa;
+}
+
+.back-to-top a {
+    font-size: 12px;
+    color: #1668C1;
+    text-decoration: none;
+}
+
+.back-to-top a:hover {
+    text-decoration: underline;
+}
