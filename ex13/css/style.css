@@ -1,0 +1,87 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #f1f2f4;
+    font-family: Arial, sans-serif;
+}
+
+/* Khung chứa toàn bộ đồng hồ */
+.container {
+    width: 90%;
+    margin: 50px auto;
+}
+
+/* Khung đồng hồ nền đen */
+.clock {
+    width: 100%;
+    height: 250px;
+
+    background-color: #000000;
+
+    border-radius: 25px;
+
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+
+    padding-top: 35px;
+
+    gap: 10px;
+}
+
+/* Hình ảnh các chữ số */
+.clock img {
+    width: 65px;
+    height: 65px;
+    object-fit: contain;
+}
+
+/* Khung lời chào */
+.greeting {
+    width: 90%;
+    height: 150px;
+
+    background-color: white;
+
+    margin: 70px auto;
+
+    border-radius: 25px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Nội dung lời chào */
+.greeting p {
+    color: #bd2636;
+
+    font-family: Georgia, serif;
+
+    font-size: 60px;
+
+    text-align: center;
+}
+
+/* Hiển thị tốt trên điện thoại */
+@media screen and (max-width: 600px) {
+
+    .clock {
+        height: 180px;
+        gap: 3px;
+        padding-top: 30px;
+    }
+
+    .clock img {
+        width: 9%;
+        height: auto;
+    }
+
+    .greeting p {
+        font-size: 30px;
+    }
+}
