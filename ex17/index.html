@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Đăng ký tài khoản</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main class="khung-nen">
+    <form class="the-dk" id="form-dang-ky" novalidate>
+      <header class="dau-form">
+        <h1>Đăng ký tài khoản</h1>
+        <p>Dữ liệu được kiểm tra bằng JavaScript trước khi gửi.</p>
+      </header>
+
+      <div class="nhom-truong">
+        <label for="ho-ten">Họ và tên</label>
+        <input type="text" id="ho-ten" placeholder="Nhập họ và tên">
+        <div class="tb" id="tb-ho-ten"></div>
+      </div>
+
+      <div class="nhom-truong">
+        <label for="email">Email</label>
+        <input type="email" id="email" placeholder="ví dụ: an.nv@tlu.edu.vn">
+        <div class="tb" id="tb-email"></div>
+      </div>
+
+      <div class="nhom-truong">
+        <label for="mat-khau">Mật khẩu</label>
+        <input type="password" id="mat-khau" placeholder="Ít nhất 6 ký tự">
+        <div class="tb" id="tb-mat-khau"></div>
+      </div>
+
+      <div class="nhom-truong">
+        <label for="xac-nhan-mk">Xác nhận mật khẩu</label>
+        <input type="password" id="xac-nhan-mk" placeholder="Nhập lại mật khẩu">
+        <div class="tb" id="tb-xac-nhan-mk"></div>
+      </div>
+
+      <button type="submit" class="nut-dk">Đăng ký</button>
+      <div class="tb-thanh-cong" id="tb-thanh-cong"></div>
+    </form>
+  </main>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

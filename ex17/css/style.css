@@ -1,0 +1,134 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  background-color: #fff7ed;
+  color: #374151;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 36px 16px;
+}
+
+.khung-nen {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+form.the-dk {
+  width: 560px;
+  max-width: 100%;
+  background-color: #ffffff;
+  border: 1px solid #fed7aa;
+  border-radius: 12px;
+  padding: 30px 32px;
+  box-shadow: 0 12px 30px rgba(194, 65, 12, 0.08);
+}
+
+.dau-form {
+  margin-bottom: 20px;
+}
+
+.dau-form h1 {
+  color: #c2410c;
+  font-size: 1.7rem;
+  font-weight: 700;
+  line-height: 1.25;
+  margin-bottom: 6px;
+}
+
+.dau-form p {
+  color: #6b7280;
+  font-size: 0.98rem;
+}
+
+.nhom-truong {
+  margin-bottom: 16px;
+}
+
+.nhom-truong label {
+  display: block;
+  font-size: 0.98rem;
+  font-weight: 600;
+  color: #374151;
+  margin-bottom: 8px;
+}
+
+.nhom-truong input {
+  width: 100%;
+  height: 48px;
+  padding: 0 16px;
+  font-size: 1.02rem;
+  color: #111827;
+  background-color: #ffffff;
+  border: 1.5px solid #d1d5db;
+  border-radius: 10px;
+  outline: none;
+  transition: border-color 0.15s ease, background-color 0.15s ease;
+}
+
+.nhom-truong input::placeholder {
+  color: #9ca3af;
+}
+
+.nhom-truong input:focus {
+  border-color: #c2410c;
+}
+
+input.loi {
+  border: 2px solid #dc2626;
+  background-color: #fef2f2;
+}
+
+input.ok {
+  border: 2px solid #16a34a;
+  background-color: #ffffff;
+}
+
+.tb {
+  margin-top: 6px;
+  font-size: 0.92rem;
+  font-weight: 500;
+  line-height: 1.3;
+  min-height: 20px;
+}
+
+.tb.loi {
+  color: #dc2626;
+}
+
+.tb.ok {
+  color: #16a34a;
+}
+
+button[type="submit"].nut-dk,
+.nut-dk {
+  width: 100%;
+  height: 48px;
+  margin-top: 8px;
+  background-color: #c2410c;
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  font-size: 1.05rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.nut-dk:hover {
+  background-color: #9a3412;
+}
+
+.tb-thanh-cong {
+  margin-top: 14px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: #16a34a;
+  text-align: center;
+}
