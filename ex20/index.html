@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bài 20: Phòng thí nghiệm hiệu ứng ảnh với CSS3 &amp; SVG Filter</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <main class="container">
+    <section class="khung-anh">
+      <div class="anh-wrapper">
+        <img id="anh-hieu-ung" src="images/hoahong.gif" alt="Hoa hồng">
+      </div>
+      <p class="chu-nghe-thuat">Special For You</p>
+    </section>
+
+    <nav class="thanh-nut" aria-label="Chọn hiệu ứng ảnh">
+      <button type="button" class="nut-fx active" data-fx="">Original</button>
+      <button type="button" class="nut-fx" data-fx="fx-gray">Gray</button>
+      <button type="button" class="nut-fx" data-fx="fx-xray">Xray</button>
+      <button type="button" class="nut-fx" data-fx="fx-invert">Invert</button>
+      <button type="button" class="nut-fx" data-fx="fx-fliph">FlipH</button>
+      <button type="button" class="nut-fx" data-fx="fx-flipv">FlipV</button>
+      <button type="button" class="nut-fx" data-fx="fx-glow">Glow</button>
+      <button type="button" class="nut-fx" data-fx="fx-shadow">Shadow</button>
+      <button type="button" class="nut-fx" data-fx="fx-bold-shadow">Bold Shadow</button>
+      <button type="button" class="nut-fx" data-fx="fx-drop-shadow">DropShadow</button>
+      <button type="button" class="nut-fx" data-fx="fx-blur">Blur</button>
+      <button type="button" class="nut-fx" data-fx="fx-wave">Wave</button>
+      <button type="button" class="nut-fx" data-fx="fx-mask">Mask</button>
+      <button type="button" class="nut-fx" data-fx="fx-alpha">Alpha</button>
+    </nav>
+  </main>
+
+  <svg class="svg-filters" aria-hidden="true">
+    <defs>
+      <filter id="song">
+        <feTurbulence type="fractalNoise" baseFrequency="0.02 0.08" numOctaves="2" result="noise" />
+        <feDisplacementMap in="SourceGraphic" in2="noise" scale="16" xChannelSelector="R" yChannelSelector="G" />
+      </filter>
+    </defs>
+  </svg>
+
+  <script>
+    const img = document.getElementById('anh-hieu-ung');
+    const buttons = document.querySelectorAll('.nut-fx');
+    const fxClasses = Array.from(buttons)
+      .map((b) => b.dataset.fx)
+      .filter(Boolean);
+
+    buttons.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        buttons.forEach((b) => b.classList.remove('active'));
+        btn.classList.add('active');
+
+        img.classList.remove(...fxClasses);
+        if (btn.dataset.fx) {
+          img.classList.add(btn.dataset.fx);
+        }
+      });
+    });
+  </script>
+
+</body>
+</html>
