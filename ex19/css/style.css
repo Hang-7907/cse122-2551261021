@@ -1,0 +1,98 @@
+:root {
+    --title-color: #C9A227;
+    --accent-color: #E07B00;
+    --text-color: #333333;
+    --bg-color: #ffffff;
+    --box-bg: #ffffff;
+    --shadow-color: rgba(0, 0, 0, 0.2);
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+    color: var(--text-color);
+    background-color: var(--bg-color);
+    padding: 24px;
+}
+
+/* Bố cục 2 cột ảnh trái - chữ phải (300px 1fr) */
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 300px 1fr;
+    gap: 24px;
+    align-items: start;
+}
+
+/* Cột trái: Ảnh đồi cát bo góc 8px và có bóng đổ */
+.image-col img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px var(--shadow-color);
+}
+
+/* Tiêu đề màu vàng đồng #C9A227, cỡ 28px, bóng đổ kép */
+.content-col h1 {
+    color: var(--title-color);
+    font-size: 28px;
+    font-weight: 700;
+    margin-bottom: 16px;
+    text-shadow: 1px 1px 0 var(--bg-color), 2px 2px 4px rgba(0, 0, 0, 0.25);
+}
+
+/* Khung nội dung viền nét đứt màu cam, bo góc 8px */
+.content-box {
+    border: 2px dashed var(--accent-color);
+    border-radius: 8px;
+    padding: 16px 20px;
+    background-color: var(--box-bg);
+}
+
+.content-box p {
+    margin-bottom: 12px;
+    text-align: justify;
+}
+
+.content-box p:last-child {
+    margin-bottom: 0;
+}
+
+/* Tô nổi bật từ khóa địa danh */
+.highlight {
+    color: var(--accent-color);
+    font-weight: 700;
+}
+
+/* Responsive cho màn hình nhỏ */
+@media (max-width: 600px) {
+    body {
+        padding: 16px;
+    }
+
+    .container {
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .content-col h1 {
+        font-size: 24px;
+    }
+}
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --text-color: #f3f4f6;
+        --bg-color: #111827;
+        --box-bg: #1f2937;
+        --shadow-color: rgba(0, 0, 0, 0.5);
+    }
+}
