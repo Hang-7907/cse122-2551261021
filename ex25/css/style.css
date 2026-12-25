@@ -1,0 +1,24 @@
+:root {
+  --card-img-height: 180px;
+}
+
+.card-img-top {
+  height: var(--card-img-height);
+  width: 100%;
+  object-fit: cover;
+}
+
+.drawer :is(a, button):focus-visible,
+.card a:focus-visible,
+.navbar a:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .card,
+  .drawer,
+  .btn-outline {
+    transition: none;
+  }
+}
