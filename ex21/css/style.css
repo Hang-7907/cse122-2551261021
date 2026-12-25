@@ -1,0 +1,192 @@
+:root {
+  --red-main: #c62828;
+  --red-dark: #8e0000;
+  --gold-bg: #ffe082;
+  --surface: #ffffff;
+  --border-soft: #e2e8f0;
+  --text-main: #1e293b;
+  --text-inverse: #ffffff;
+  --col-menu: 200px;
+  --col-qc: 160px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  color: var(--text-main);
+  background: #f8fafc;
+}
+
+/* Lưới 4 vùng thay thế <frameset> */
+.khung-4-vung {
+  display: grid;
+  grid-template-columns: var(--col-menu) minmax(0, 1fr) var(--col-qc);
+  grid-template-areas:
+    "banner banner banner"
+    "menu   main   qc";
+  min-height: 100vh;
+}
+
+/* 1. Banner */
+.banner {
+  grid-area: banner;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 14px 20px;
+  color: var(--text-inverse);
+  background-color: var(--red-main);
+  background-image:
+    linear-gradient(90deg, rgba(142, 0, 0, 0.78), rgba(198, 40, 40, 0.65)),
+    url("../images/Nen_banner.jpg");
+  background-size: cover;
+  background-position: center;
+}
+
+.banner-logo {
+  display: block;
+  flex-shrink: 0;
+  border-radius: 6px;
+}
+
+.banner-title {
+  margin: 0;
+  font-size: 1.5rem;
+}
+
+/* 2. Menu dọc bên trái */
+.menu-doc {
+  grid-area: menu;
+  background: linear-gradient(180deg, var(--red-main), var(--red-dark));
+  padding: 12px 0;
+}
+
+.menu-doc a {
+  display: block;
+  padding: 10px 16px;
+  color: var(--text-inverse);
+  text-decoration: none;
+  border-left: 3px solid transparent;
+  transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.menu-doc a:hover,
+.menu-doc a.active {
+  background-color: rgba(255, 255, 255, 0.16);
+  border-left-color: var(--gold-bg);
+}
+
+.menu-doc a:focus-visible,
+.hop-vang a:focus-visible,
+.qc-item:focus-visible {
+  outline: 2px solid var(--gold-bg);
+  outline-offset: -2px;
+}
+
+/* 3. Nội dung chính */
+.noi-dung {
+  grid-area: main;
+  padding: 20px 24px;
+  background: var(--surface);
+  border-bottom: 1px solid var(--border-soft);
+}
+
+.tieu-de-chinh {
+  margin: 0 0 14px;
+  font-size: 1.35rem;
+}
+
+.hop-vang {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding: 10px 14px;
+  background: var(--gold-bg);
+  border-radius: 6px;
+}
+
+.hop-vang a {
+  color: var(--text-main);
+  text-decoration: none;
+  font-weight: 600;
+  padding: 4px 8px;
+  border-radius: 4px;
+}
+
+.hop-vang a:hover {
+  background: rgba(0, 0, 0, 0.08);
+}
+
+.khung-nd {
+  margin-top: 16px;
+  padding: 16px;
+  border: 1px solid var(--border-soft);
+  border-radius: 6px;
+}
+
+/* 4. Quảng cáo bên phải */
+.quang-cao {
+  grid-area: qc;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding: 14px 8px;
+  align-items: center;
+  background: #f1f5f9;
+  border-left: 1px solid var(--border-soft);
+}
+
+.qc-item img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  border-radius: 4px;
+}
+
+/* Responsive: gộp về 1 cột trên di động */
+@media (max-width: 768px) {
+  .khung-4-vung {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas:
+      "banner"
+      "menu"
+      "main"
+      "qc";
+  }
+
+  .menu-doc {
+    display: flex;
+    flex-wrap: wrap;
+    padding: 6px 8px;
+  }
+
+  .menu-doc a {
+    border-left: none;
+    border-bottom: 2px solid transparent;
+    padding: 8px 12px;
+  }
+
+  .menu-doc a.active {
+    border-bottom-color: var(--gold-bg);
+  }
+
+  .quang-cao {
+    flex-direction: row;
+    justify-content: center;
+    flex-wrap: wrap;
+    border-left: none;
+    border-top: 1px solid var(--border-soft);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .menu-doc a {
+    transition: none;
+  }
+}
