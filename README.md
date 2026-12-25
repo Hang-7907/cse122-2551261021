@@ -53,7 +53,7 @@ Repository lưu trữ **30 bài thực hành** (`ex01` – `ex30`) của môn CS
 | 21 | `ex21` | Bố cục cổng thông tin 4 vùng với CSS Grid Areas | Đã nộp |
 | 22 | `ex22` | Chuyển đổi giao diện Sáng / Tối với CSS Variables & JS | Đã nộp |
 | 23 | `ex23` | Thư viện ảnh nghệ thuật với hiệu ứng Hover Zoom | Đã nộp |
-| 24 | `ex24` | Bảng giá dịch vụ 3 gói chuyên nghiệp (Pricing Table) | Chưa nộp |
+| 24 | `ex24` | Bảng giá dịch vụ 3 gói chuyên nghiệp (Pricing Table) | Đã nộp |
 
 ### Chương 4: Thiết Kế Giao Diện Responsive Với Bootstrap 6 (6 bài)
 | Bài | Thư mục | Tên bài | Trạng thái |

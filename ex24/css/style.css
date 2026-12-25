@@ -1,0 +1,181 @@
+:root {
+  --nen-trang: #f8fafc;
+  --nen-the: #ffffff;
+  --chu-chinh: #0f172a;
+  --chu-phu: #475569;
+  --vien: #e2e8f0;
+  --nhan: #2563eb;
+  --nhan-dam: #1d4ed8;
+  --bo-goc: 14px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  background-color: var(--nen-trang);
+  color: var(--chu-chinh);
+}
+
+.khung-bang-gia {
+  max-width: 1060px;
+  margin: 0 auto;
+  padding: 40px 20px 56px;
+}
+
+.phan-dau {
+  text-align: center;
+  margin-bottom: 32px;
+}
+
+.phan-dau h1 {
+  margin: 0 0 8px;
+  font-size: 2rem;
+}
+
+.mo-ta {
+  margin: 0;
+  color: var(--chu-phu);
+}
+
+/* Lưới 3 gói ngang trên desktop */
+.luoi-goi {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+  align-items: stretch;
+}
+
+.goi-gia {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  background-color: var(--nen-the);
+  border: 1px solid var(--vien);
+  border-radius: var(--bo-goc);
+  padding: 26px 22px;
+  box-shadow: 0 6px 20px rgba(15, 23, 42, 0.06);
+  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+.goi-gia:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 14px 28px rgba(15, 23, 42, 0.12);
+}
+
+/* Gói nổi bật dùng class (không dùng #id đè độ ưu tiên) */
+.goi-noi-bat {
+  border: 2px solid var(--nhan);
+  box-shadow: 0 14px 32px rgba(37, 99, 235, 0.16);
+}
+
+.nhan-goi {
+  position: absolute;
+  top: -12px;
+  right: 18px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background-color: var(--nhan);
+  color: #ffffff;
+  font-size: 0.78rem;
+  font-weight: 600;
+}
+
+.ten-goi {
+  margin: 0 0 8px;
+  font-size: 1.2rem;
+}
+
+.gia-tien {
+  margin: 0 0 10px;
+  font-size: 2rem;
+  font-weight: 700;
+}
+
+.gia-tien span {
+  font-size: 0.95rem;
+  font-weight: 400;
+  color: var(--chu-phu);
+}
+
+.mo-ta-goi {
+  margin: 0 0 18px;
+  color: var(--chu-phu);
+  line-height: 1.5;
+}
+
+.danh-sach-tinh-nang {
+  list-style: none;
+  margin: 0 0 24px;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  flex: 1;
+}
+
+.danh-sach-tinh-nang li {
+  padding-left: 20px;
+  position: relative;
+}
+
+.danh-sach-tinh-nang li::before {
+  content: "✓";
+  position: absolute;
+  left: 0;
+  color: var(--nhan);
+  font-weight: 700;
+}
+
+.nut-chon {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  text-decoration: none;
+  padding: 11px 16px;
+  border-radius: 10px;
+  border: 1px solid var(--nhan);
+  color: var(--nhan);
+  font-weight: 600;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.nut-chon:hover,
+.nut-chon-chinh {
+  background-color: var(--nhan);
+  color: #ffffff;
+}
+
+.nut-chon-chinh:hover {
+  background-color: var(--nhan-dam);
+  border-color: var(--nhan-dam);
+}
+
+.nut-chon:focus-visible {
+  outline: 3px solid rgba(37, 99, 235, 0.35);
+  outline-offset: 2px;
+}
+
+@media (max-width: 860px) {
+  .luoi-goi {
+    grid-template-columns: minmax(0, 1fr);
+    max-width: 440px;
+    margin: 0 auto;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .goi-gia,
+  .nut-chon {
+    transition: none;
+  }
+
+  .goi-gia:hover {
+    transform: none;
+  }
+}
