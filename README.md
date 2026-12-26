@@ -63,7 +63,7 @@ Repository lưu trữ **30 bài thực hành** (`ex01` – `ex30`) của môn CS
 | 27 | `ex27` | Trang sản phẩm du lịch với Card, Modal & Accordion | Đã nộp |
 | 28 | `ex28` | Trình chiếu ảnh Carousel & Tabs | Đã nộp |
 | 29 | `ex29` | Bảng dữ liệu sinh viên & Phân trang | Đã nộp |
-| 30 | `ex30` | Bảng điều khiển quản trị Admin Dashboard | Chưa nộp |
+| 30 | `ex30` | Bảng điều khiển quản trị Admin Dashboard | Đã nộp |
 
 ## Hướng dẫn chạy
 ```bash
