@@ -61,7 +61,7 @@ Repository lưu trữ **30 bài thực hành** (`ex01` – `ex30`) của môn CS
 | 25 | `ex25` | Trang du lịch với Navbar & Grid | Đã nộp |
 | 26 | `ex26` | Form đăng ký CLB Lập trình Web với Bootstrap | Đã nộp |
 | 27 | `ex27` | Trang sản phẩm du lịch với Card, Modal & Accordion | Đã nộp |
-| 28 | `ex28` | Trình chiếu ảnh Carousel & Tabs | Chưa nộp |
+| 28 | `ex28` | Trình chiếu ảnh Carousel & Tabs | Đã nộp |
 | 29 | `ex29` | Bảng dữ liệu sinh viên & Phân trang | Chưa nộp |
 | 30 | `ex30` | Bảng điều khiển quản trị Admin Dashboard | Chưa nộp |
 
