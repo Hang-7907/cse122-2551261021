@@ -1,0 +1,67 @@
+:root {
+  --tour-bg: #f8f9fa;
+  --tour-surface: #ffffff;
+  --tour-text: #212529;
+  --tour-muted: #5c636a;
+  --tour-border: #dee2e6;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --tour-bg: #121416;
+    --tour-surface: #1e2226;
+    --tour-text: #f1f3f5;
+    --tour-muted: #adb5bd;
+    --tour-border: #343a40;
+  }
+}
+
+body {
+  background-color: var(--tour-bg);
+  color: var(--tour-text);
+  min-height: 100vh;
+}
+
+.tour-card {
+  background-color: var(--tour-surface);
+  border: 1px solid var(--tour-border);
+  overflow: hidden;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.tour-card:hover {
+  transform: translateY(-4px);
+}
+
+.card-img-top,
+.tour-img {
+  width: 100%;
+  height: 175px;
+  object-fit: cover;
+  display: block;
+}
+
+.accordion-header {
+  cursor: pointer;
+}
+
+@media (max-width: 575.98px) {
+  .card-img-top,
+  .tour-img {
+    height: 190px;
+  }
+
+  h2 {
+    font-size: 1.5rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tour-card {
+    transition: none;
+  }
+
+  .tour-card:hover {
+    transform: none;
+  }
+}
