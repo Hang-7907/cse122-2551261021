@@ -50,7 +50,7 @@ Repository lưu trữ **30 bài thực hành** (`ex01` – `ex30`) của môn CS
 | 18 | `ex18` | Bài viết “Bông điên điển” & Danh sách ẩm thực 2 cột | Đã nộp (8,4/10) |
 | 19 | `ex19` | Trang địa danh “Mũi Né – Huyền bí và quyến rũ” | Đã nộp (7,3/10) |
 | 20 | `ex20` | Phòng thí nghiệm hiệu ứng ảnh với CSS3 & SVG Filter | Đã nộp (5,8/10) |
-| 21 | `ex21` | Bố cục cổng thông tin 4 vùng với CSS Grid Areas | Đã nộp |
+| 21 | `ex21` | Bố cục cổng thông tin 4 vùng với CSS Grid Areas | Đã nộp  |
 | 22 | `ex22` | Chuyển đổi giao diện Sáng / Tối với CSS Variables & JS | Đã nộp |
 | 23 | `ex23` | Thư viện ảnh nghệ thuật với hiệu ứng Hover Zoom | Đã nộp |
 | 24 | `ex24` | Bảng giá dịch vụ 3 gói chuyên nghiệp (Pricing Table) | Đã nộp |
@@ -60,7 +60,7 @@ Repository lưu trữ **30 bài thực hành** (`ex01` – `ex30`) của môn CS
 |---|---|---|---|
 | 25 | `ex25` | Trang du lịch với Navbar & Grid | Đã nộp |
 | 26 | `ex26` | Form đăng ký CLB Lập trình Web với Bootstrap | Đã nộp |
-| 27 | `ex27` | Trang sản phẩm du lịch với Card, Modal & Accordion | Chưa nộp |
+| 27 | `ex27` | Trang sản phẩm du lịch với Card, Modal & Accordion | Đã nộp |
 | 28 | `ex28` | Trình chiếu ảnh Carousel & Tabs | Chưa nộp |
 | 29 | `ex29` | Bảng dữ liệu sinh viên & Phân trang | Chưa nộp |
 | 30 | `ex30` | Bảng điều khiển quản trị Admin Dashboard | Chưa nộp |
